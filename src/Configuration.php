@@ -14,7 +14,7 @@ class Configuration
     protected bool $inheritFromParentContext = true;
 
     /**
-     * Whether or not to include configuration from `{configFolder}/Default.php'
+     * Whether or not to include configuration from `{configFolder}/ConfigDefault.php`
      *
      * @var bool
      */
@@ -203,7 +203,7 @@ class Configuration
         }
 
         if (empty($this->configFileSuffix) && $this->useFolderPerContext) {
-            throw new \InvalidArgumentException('Config file suffix must be non-empty when `useFolderPerContext` is disabled.');
+            throw new \InvalidArgumentException('Config file suffix must be non-empty when `useFolderPerContext` is enabled.');
         }
     }
 }
